@@ -25,7 +25,7 @@ Lamarque, J.F., P. Friedlingstein, B. Osias, S. Strongin, V. Balaji, K.W. Bowman
 
 ### Publications
 
-Wong, S.C.W., G.A. McKinley, R. Seager, T.W.P. Jacobson, A.R. Fay, Ö. Gürses, N. Gruber, T. Ilyina, T. Jarnikova, L. Resplandy, J. Schwinger, and R. Séférian. 60 years of global air-sea CO2 flux variability, Biogeosciences 23, 8779–8801. [doi:10.5194/bg-23-8779-2026](https://bg.copernicus.org/articles/23/8779/2026/). (97)
+Wong, S.C.W., G.A. McKinley, R. Seager, T.W.P. Jacobson, A.R. Fay, Ö. Gürses, N. Gruber, T. Ilyina, T. Jarnikova, L. Resplandy, J. Schwinger, and R. Séférian (2026) Six decades of observations-based global air-sea CO2 flux variability: synchronous decadal signals in the tropical Pacific and Southern Ocean, Biogeosciences 23, 8779–8801. [doi:10.5194/bg-23-8779-2026](https://bg.copernicus.org/articles/23/8779/2026/). (97)
 
 Fay, A.R.  D. Carroll, G.A. McKinley, N.S. Lovenduski, D. Menemenlis, and H. Zhang (2026) Quantifying the near-term response of the ocean CO2 sink to emissions mitigation. Biogeosciences, 23 8063–8077. [doi:10.5194/bg-23-8063-2026](https://bg.copernicus.org/articles/23/8063/2026/). (96)
 
