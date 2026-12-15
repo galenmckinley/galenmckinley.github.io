@@ -7,7 +7,9 @@ image: http://galenmckinley.github.io/assets/img/productivity.jpg
 
 ### Papers in Review
 
-Ford, D.J., A.R. Fay, T.H. Heimdal,G.A. McKinley, V. Cabanay, M. Gehlen, A. Roobaert, C. Rödenbeck, J. Zeng, Y. Iida, A. Watson,P. Landschützer and J.D. Shutler. Global air-sea CO2 flux adjustment for near-surface effects: consistency with independent observational constraints. submitted to GRL. 
+Heimdal, T.H., D.J. Ford, M. Keppens, J. Rogerson, A. Barton, F. Chevallier, A. Roobaert, A. Olivelli, C. Rödenbeck, A.R. Fay, G.A. McKinley, M. Gehlen, A.Y. Chen, U. Schuster, J.D. Shutler and P. Landschützer, The SOCOMv2 initiative: Evaluating the consistency of surface ocean CO2 reconstruction biases using a testbed of Earth System Models, submitted to JGR-Biogeosciences.
+
+Ford, D.J., A.R. Fay, T.H. Heimdal,G.A. McKinley, V. Cabanay, M. Gehlen, A. Roobaert, C. Rödenbeck, J. Zeng, Y. Iida, A. Watson,P. Landschützer and J.D. Shutler. Global air-sea CO2 flux adjustment for near-surface effects: consistency with independent observational constraints, submitted to GRL. 
 
 Holm, H.C., A.P. Shaum, A. Ellis, B. Acosta, A. Chen, B. Wing, G.A. McKinley, S.T. Dyhrman and S.J. Hurley. Using global climate models to inform multi-driver biological ocean experiments, submitted to Global Change Biology.
 
