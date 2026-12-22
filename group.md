@@ -27,12 +27,6 @@ Amanda’s research centers on the study of patterns of air-sea CO2 exchange in 
 
 Thea is an Associate Research Scientist in the McKinley group. She is improving current estimates of global air-sea CO2 fluxes using observations, models and machine learning. She received her PhD in 2018 from the Centre for Earth Evolution and Dynamics (CEED) at the University of Oslo (UiO). Before becoming a member of the McKinley group she was a postdoctoral researcher at UiO focusing on the long-term carbon cycle, paleoclimate and carbon release from Large Igneous Provinces. 
 
-
-### CE BIAN 
-![Photo of Ce Bian]({{site.baseurl}}/assets/img/CeBian2024.jpg){:height="30%" width="30%"}
-
-Bian is a postdoctoral researcher in the McKinley Group. Her research focuses on understanding how the Atlantic Meridional Overturning Circulation (AMOC) influences the transport and storage of human-produced carbon (Cant) in the North Atlantic, using observational data and Earth System Models. She explores how various physical processes contribute to changes in the ocean carbon sink, and how these processes may evolve under global warming. Bian received her PhD in Ocean and Atmospheric Sciences from Ocean University of China. Prior to joining the McKinley Group, she researched the mechanisms behind extreme heat events, such as marine heatwaves and atmospheric heatwaves, and their responses to climate change. 
-
 ### PARIDHI RUSTOGI
 ![Photo of Paridhi Rustogi]({{site.baseurl}}/assets/img/ParidhiRustogi_Portrait_sm2.jpg){:height="30%" width="30%"}
 
@@ -67,6 +61,8 @@ I am glad to discuss graduate school opportunities with students interested in u
 
 
 ### Former group members at Columbia / LDEO
+
+Ce Bian investigated the transport of anthropogenic carbon in the Atlantic meridional overturning circulation from 2024-2026 in the McKinley Group. She is now a postdoctoral researcher at LDEO in the Horton group, studying marine heat waves. 
 
 Arvind Nagabhirava received an MS in Data Science in December 2025. In research project with the group, he implemented Data Shapley to quantify the value of specific segments of available surface ocean pCO2 data to machine learning algorithms. He is now employed at Barclays, and continues to collaborate with the group to complete this project. 
 
