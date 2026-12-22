@@ -62,7 +62,7 @@ I am glad to discuss graduate school opportunities with students interested in u
 
 ### Former group members at Columbia / LDEO
 
-Ce Bian investigated the transport of anthropogenic carbon in the Atlantic meridional overturning circulation from 2024-2026 in the McKinley Group. She is now a postdoctoral researcher at LDEO in the Horton group, studying marine heat waves. 
+Ce Bian investigated the transport of anthropogenic carbon in the Atlantic meridional overturning circulation from 2024-2026 as a postdoctoral researcher in the McKinley Group. She is now doing research in the Horton group at LDEO. 
 
 Arvind Nagabhirava received an MS in Data Science in December 2025. In research project with the group, he implemented Data Shapley to quantify the value of specific segments of available surface ocean pCO2 data to machine learning algorithms. He is now employed at Barclays, and continues to collaborate with the group to complete this project. 
 
